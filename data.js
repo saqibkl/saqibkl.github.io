@@ -4092,7 +4092,7 @@ window.PROJECTS = [
     "h": 1143
    },
    {
-    "src": "img/harmonia-wellness-brand-identity-product-design/03.jpg",
+    "src": "img/harmonia-wellness-brand-identity-product-design/03_v02.jpg",
     "w": 1600,
     "h": 1143
    },
