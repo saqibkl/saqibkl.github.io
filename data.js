@@ -5845,5 +5845,46 @@ window.PROJECTS = [
     "h": 1990
    }
   ]
- }
+ },
+{
+ "slug": "autonomy-labs-brand-identity",
+ "guide": "https://www.figma.com/design/klVRZ4iPTDrwan46egtUWP?node-id=29-2",
+ "seamless": true,
+ "type": "brand",
+ "title": "Autonomy Labs: AI Infrastructure Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": [
+  "brand identity",
+  "branding",
+  "ai"
+ ],
+ "thumb": {
+  "src": "img/autonomy-labs-brand-identity/thumb-g.jpg",
+  "w": 1200,
+  "h": 938
+ },
+ "images": [
+ { "src": "img/autonomy-labs-brand-identity/01.jpg", "w": 1600, "h": 983 },
+ { "src": "img/autonomy-labs-brand-identity/02.jpg", "w": 2800, "h": 1640 },
+ { "src": "img/autonomy-labs-brand-identity/03.mp4" },
+ { "src": "img/autonomy-labs-brand-identity/04.mp4" },
+ { "src": "img/autonomy-labs-brand-identity/05.jpg", "w": 2800, "h": 1560 },
+ { "src": "img/autonomy-labs-brand-identity/06.mp4" },
+ { "src": "img/autonomy-labs-brand-identity/07.jpg", "w": 2800, "h": 1400 },
+ { "src": "img/autonomy-labs-brand-identity/08.jpg", "w": 2800, "h": 1520 },
+ { "src": "img/autonomy-labs-brand-identity/09.jpg", "w": 2800, "h": 2254 },
+ { "src": "img/autonomy-labs-brand-identity/10.mp4" },
+ { "src": "img/autonomy-labs-brand-identity/11.jpg", "w": 2800, "h": 1576 },
+ { "src": "img/autonomy-labs-brand-identity/12.mp4" },
+ { "src": "img/autonomy-labs-brand-identity/13.jpg", "w": 2800, "h": 1750 },
+ { "src": "img/autonomy-labs-brand-identity/14.jpg", "w": 2800, "h": 1640 },
+ { "src": "img/autonomy-labs-brand-identity/15.jpg", "w": 2800, "h": 1576 },
+ { "src": "img/autonomy-labs-brand-identity/16.jpg", "w": 2800, "h": 1800 },
+ { "src": "img/autonomy-labs-brand-identity/17.jpg", "w": 2800, "h": 1576 },
+ { "src": "img/autonomy-labs-brand-identity/18.jpg", "w": 2800, "h": 1600 },
+ { "src": "img/autonomy-labs-brand-identity/19.jpg", "w": 2800, "h": 1050 },
+ { "src": "img/autonomy-labs-brand-identity/20.jpg", "w": 2800, "h": 1040 }
+ ]
+}
 ];
