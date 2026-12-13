@@ -333,6 +333,97 @@ window.PROJECTS = [
 ]
 },
 {
+ "slug": "nordguard-brand-identity",
+ "guide": "https://www.figma.com/design/2zN3X8NFgWg1OtNq3I3Mcz?node-id=64-2",
+ "seamless": true,
+ "type": "brand",
+ "title": "Nordguard: Steel Tower Systems Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": [
+  "brand identity",
+  "branding",
+  "industrial"
+ ],
+ "thumb": {
+  "src": "img/nordguard-brand-identity/thumb.jpg",
+  "w": 1200,
+  "h": 938
+ },
+ "images": [
+  {
+   "src": "img/nordguard-brand-identity/01.mp4",
+   "w": 1600,
+   "h": 982
+  },
+  {
+   "src": "img/nordguard-brand-identity/02.jpg",
+   "w": 2800,
+   "h": 1520
+  },
+  {
+   "src": "img/nordguard-brand-identity/03.jpg",
+   "w": 2800,
+   "h": 1600
+  },
+  {
+   "src": "img/nordguard-brand-identity/04.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/nordguard-brand-identity/05.jpg",
+   "w": 2800,
+   "h": 1640
+  },
+  {
+   "src": "img/nordguard-brand-identity/06.jpg",
+   "w": 2800,
+   "h": 1600
+  },
+  {
+   "src": "img/nordguard-brand-identity/07.mp4",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "src": "img/nordguard-brand-identity/08.mp4",
+   "w": 1600,
+   "h": 982
+  },
+  {
+   "src": "img/nordguard-brand-identity/09.jpg",
+   "w": 2800,
+   "h": 1576
+  },
+  {
+   "src": "img/nordguard-brand-identity/10.jpg",
+   "w": 2800,
+   "h": 1720
+  },
+  {
+   "src": "img/nordguard-brand-identity/11.jpg",
+   "w": 2800,
+   "h": 2100
+  },
+  {
+   "src": "img/nordguard-brand-identity/12.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/nordguard-brand-identity/13.jpg",
+   "w": 2800,
+   "h": 1576
+  },
+  {
+   "src": "img/nordguard-brand-identity/14.jpg",
+   "w": 2800,
+   "h": 1576
+  }
+ ]
+},
+{
  "slug": "noara-labs-brand-identity",
  "guide": "https://www.figma.com/design/Glis03aYjtMoEQyx4JLfHo",
  "seamless": true,
