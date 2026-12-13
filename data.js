@@ -5886,5 +5886,36 @@ window.PROJECTS = [
  { "src": "img/autonomy-labs-brand-identity/19.jpg", "w": 2800, "h": 1050 },
  { "src": "img/autonomy-labs-brand-identity/20.jpg", "w": 2800, "h": 1040 }
  ]
+},
+{
+ "slug": "rare-words-brand-identity",
+ "guide": "https://www.figma.com/design/NcYycXDR8ZyUqi3Jes3cs4?node-id=72-2",
+ "seamless": true,
+ "type": "brand",
+ "title": "Rare Words: Editorial Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": ["brand identity", "branding", "editorial"],
+ "thumb": { "src": "img/rare-words-brand-identity/thumb.jpg", "w": 1200, "h": 938 },
+ "images": [
+ { "src": "img/rare-words-brand-identity/01.mp4", "w": 2800, "h": 1800 },
+ { "src": "img/rare-words-brand-identity/02.jpg", "w": 2800, "h": 1720 },
+ { "src": "img/rare-words-brand-identity/03.mp4", "w": 2800, "h": 1760 },
+ { "src": "img/rare-words-brand-identity/04.jpg", "w": 2800, "h": 2000 },
+ { "src": "img/rare-words-brand-identity/05.jpg", "w": 2800, "h": 1640 },
+ { "src": "img/rare-words-brand-identity/06.mp4", "w": 2800, "h": 1800 },
+ { "src": "img/rare-words-brand-identity/07.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/rare-words-brand-identity/08.jpg", "w": 2800, "h": 1800 },
+ { "src": "img/rare-words-brand-identity/09.jpg", "w": 2800, "h": 1720 },
+ { "src": "img/rare-words-brand-identity/10.mp4", "w": 2800, "h": 1640 },
+ { "src": "img/rare-words-brand-identity/11.jpg", "w": 2800, "h": 1700 },
+ { "src": "img/rare-words-brand-identity/12.jpg", "w": 2800, "h": 1700 },
+ { "src": "img/rare-words-brand-identity/13.jpg", "w": 2800, "h": 1750 },
+ { "src": "img/rare-words-brand-identity/14.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/rare-words-brand-identity/15.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/rare-words-brand-identity/16.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/rare-words-brand-identity/17.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/rare-words-brand-identity/18.jpg", "w": 2800, "h": 1800 }
+ ]
 }
 ];
