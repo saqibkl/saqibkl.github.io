@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Project | Saqib Kamal</title>
 <meta name="description" content="Case study by Saqib Kamal.">
-<meta name="theme-color" content="#fafafa">
+<meta name="theme-color" content="#0f0f10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
@@ -16,23 +16,12 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
-  <div class="wrap">
-    <a class="back" href="./#work">← All work</a>
-    <form class="nav-search" action="./" method="get" role="search">
-      <label class="sr" for="q">Search work</label>
-      <input id="q" name="q" type="search" placeholder="Search work: SaaS, logo, ecommerce" autocomplete="off" spellcheck="false">
-      <button class="go" type="submit" aria-label="Search"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
-    </form>
-    <nav class="nav-links" aria-label="Main">
-      <a class="btn primary sm" href="https://www.upwork.com/freelancers/saqibkl" target="_blank" rel="noopener">Get in touch</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap" id="case"></main>
-
-<footer class="wrap">© 2026 Saqib Kamal</footer>
+<div class="viewer-page">
+  <a class="sheet-close back" href="./#work" aria-label="Close project"><i class="ph ph-x" aria-hidden="true"></i></a>
+  <main class="sheet-panel" id="case"></main>
+  <button class="v-arrow v-prev" type="button" aria-label="Previous project"><i class="ph ph-caret-left" aria-hidden="true"></i><span>Previous</span></button>
+  <button class="v-arrow v-next" type="button" aria-label="Next project"><i class="ph ph-caret-right" aria-hidden="true"></i><span>Next</span></button>
+</div>
 
 <script src="data.js"></script>
 <script src="cases.js"></script>
