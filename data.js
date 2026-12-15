@@ -507,6 +507,11 @@ window.PROJECTS = [
    "src": "img/made-easy-marketing-brand-identity/13.jpg",
    "w": 2800,
    "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/14.jpg",
+   "w": 2800,
+   "h": 1800
   }
  ]
 },
