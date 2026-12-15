@@ -5979,6 +5979,31 @@ window.PROJECTS = [
  ]
 },
 {
+ "slug": "apidox-brand-identity",
+ "guide": "https://www.figma.com/design/e7rjGUfrOESBkkNPHy0FB1?node-id=29-21",
+ "seamless": true,
+ "type": "brand",
+ "title": "Apidox: API Documentation SaaS Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": ["brand identity", "branding", "saas"],
+ "thumb": { "src": "img/apidox-brand-identity/thumb_v10.jpg", "w": 1200, "h": 938 },
+ "images": [
+ { "src": "img/apidox-brand-identity/01_v10.mp4", "w": 1400, "h": 900 },
+ { "src": "img/apidox-brand-identity/02_v10.mp4", "w": 1400, "h": 1000 },
+ { "src": "img/apidox-brand-identity/03_v10.mp4", "w": 1400, "h": 828 },
+ { "src": "img/apidox-brand-identity/04_v10.mp4", "w": 1400, "h": 720 },
+ { "src": "img/apidox-brand-identity/05_v10.mp4", "w": 1400, "h": 1300 },
+ { "src": "img/apidox-brand-identity/06_v10.mp4", "w": 1400, "h": 788 },
+ { "src": "img/apidox-brand-identity/07_v10.mp4", "w": 1400, "h": 1858 },
+ { "src": "img/apidox-brand-identity/08_v10.mp4", "w": 1400, "h": 1640 },
+ { "src": "img/apidox-brand-identity/09_v10.mp4", "w": 1400, "h": 820 },
+ { "src": "img/apidox-brand-identity/10_v10.mp4", "w": 1400, "h": 828 },
+ { "src": "img/apidox-brand-identity/11_v10.mp4", "w": 1400, "h": 828 },
+ { "src": "img/apidox-brand-identity/12_v10.mp4", "w": 1400, "h": 440 }
+ ]
+},
+{
  "slug": "rare-words-brand-identity",
  "guide": "https://www.figma.com/design/NcYycXDR8ZyUqi3Jes3cs4?node-id=72-2",
  "seamless": true,

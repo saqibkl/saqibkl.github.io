@@ -102,7 +102,7 @@ window.CASES = {
   ],
   "about": [
    "Apidox is a SaaS platform that turns code into clear API documentation for developer teams.",
-   "We built the identity around a bold wordmark with a pixel-block O, a Bluebonnet and Cetacean Blue palette with Clash Display, and carried it across stationery, the app icon and a web app style guide."
+   "We built the identity around an O that opens like a page, with four blocks folding around it like brackets. Logo Blue, Navy and Periwinkle on Mist, with Clash Display and Manrope, carry it across the docs app, the mobile app, a changelog, a pattern system and stationery."
   ]
  },
  "rare-words-brand-identity": {
