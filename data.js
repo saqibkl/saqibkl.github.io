@@ -424,6 +424,93 @@ window.PROJECTS = [
  ]
 },
 {
+ "slug": "made-easy-marketing-brand-identity",
+ "guide": "https://www.figma.com/design/KMtBTesmAgisSr14VDvvxt?node-id=23-6356",
+ "seamless": true,
+ "type": "brand",
+ "title": "Made Easy Marketing: Agency Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": [
+  "brand identity",
+  "marketing agency",
+  "logo design",
+  "web design"
+ ],
+ "thumb": {
+  "src": "img/made-easy-marketing-brand-identity/thumb.jpg",
+  "w": 1200,
+  "h": 938
+ },
+ "images": [
+  {
+   "src": "img/made-easy-marketing-brand-identity/01.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/02.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/03.jpg",
+   "w": 2800,
+   "h": 3600
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/04.mp4",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/05.jpg",
+   "w": 2800,
+   "h": 1912
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/06.mp4",
+   "w": 2800,
+   "h": 1912
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/07.mp4",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/08.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/09.mp4",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/10.mp4",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/11.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/12.jpg",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/made-easy-marketing-brand-identity/13.jpg",
+   "w": 2800,
+   "h": 1800
+  }
+ ]
+},
+{
  "slug": "noara-labs-brand-identity",
  "guide": "https://www.figma.com/design/Glis03aYjtMoEQyx4JLfHo",
  "seamless": true,
