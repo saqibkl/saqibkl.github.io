@@ -6353,5 +6353,26 @@ window.PROJECTS = [
    "h": 1572
   }
  ]
+},
+{
+ "slug": "patte-de-panthere-brand-identity",
+ "guide": "https://www.figma.com/design/v0Szq6i3KJRZCIlZZKLq8l?node-id=29-2",
+ "seamless": true,
+ "type": "brand",
+ "title": "Patte de Panthère: Luxury Accessories Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": ["brand identity", "branding", "luxury"],
+ "thumb": { "src": "img/patte-de-panthere-brand-identity/thumb_v12.jpg", "w": 1200, "h": 938 },
+ "images": [
+ { "src": "img/patte-de-panthere-brand-identity/01_v12.mp4", "w": 1600, "h": 1814 },
+ { "src": "img/patte-de-panthere-brand-identity/02_v12.jpg", "w": 2800, "h": 1400 },
+ { "src": "img/patte-de-panthere-brand-identity/03_v12.jpg", "w": 2800, "h": 3000 },
+ { "src": "img/patte-de-panthere-brand-identity/04_v12.jpg", "w": 2800, "h": 9278 },
+ { "src": "img/patte-de-panthere-brand-identity/05_v12.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/patte-de-panthere-brand-identity/06_v12.mp4", "w": 1600, "h": 3974 },
+ { "src": "img/patte-de-panthere-brand-identity/07_v12.jpg", "w": 2800, "h": 1866 },
+ { "src": "img/patte-de-panthere-brand-identity/08_v12.jpg", "w": 2800, "h": 1866 }
+ ]
 }
 ];
