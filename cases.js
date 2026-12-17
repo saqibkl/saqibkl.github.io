@@ -24,7 +24,7 @@ window.CASES = {
   ],
   "about": [
    "Cruise Command is a software platform for modern cruise travel, bringing research, planning, budgets and onboard plans into one workspace.",
-   "We built the identity around a C that holds a compass needle, a Navy and Yellow Ocher palette with Archivo, and carried it across stationery, a pattern, the website and a product design system."
+   "We built the identity around a C that holds a compass needle, a Navy and Yellow Ochre palette with Archivo, and carried it across the product UI, a pattern, travel documents, signage and social."
   ]
  },
  "nordguard-brand-identity": {

@@ -6247,5 +6247,111 @@ window.PROJECTS = [
    "h": 1840
   }
  ]
+},
+{
+ "slug": "cruise-command-brand-identity",
+ "guide": "https://www.figma.com/design/FfQzEGpxOpwYmTp7AiXJPj?node-id=151-3",
+ "seamless": true,
+ "type": "brand",
+ "title": "Cruise Command: Cruise Planning SaaS Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": [
+  "brand identity",
+  "branding",
+  "saas"
+ ],
+ "thumb": {
+  "src": "img/cruise-command-brand-identity/thumb.jpg",
+  "w": 1200,
+  "h": 938
+ },
+ "images": [
+  {
+   "src": "img/cruise-command-brand-identity/01.jpg",
+   "w": 2800,
+   "h": 1856
+  },
+  {
+   "src": "img/cruise-command-brand-identity/02.jpg",
+   "w": 2800,
+   "h": 1532
+  },
+  {
+   "src": "img/cruise-command-brand-identity/03.jpg",
+   "w": 2800,
+   "h": 638
+  },
+  {
+   "src": "img/cruise-command-brand-identity/04.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/05.mp4",
+   "w": 2800,
+   "h": 1576
+  },
+  {
+   "src": "img/cruise-command-brand-identity/06.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/07.jpg",
+   "w": 2800,
+   "h": 1732
+  },
+  {
+   "src": "img/cruise-command-brand-identity/08.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/09.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/10.jpg",
+   "w": 2800,
+   "h": 1790
+  },
+  {
+   "src": "img/cruise-command-brand-identity/11.mp4",
+   "w": 2800,
+   "h": 1800
+  },
+  {
+   "src": "img/cruise-command-brand-identity/12.jpg",
+   "w": 2800,
+   "h": 1742
+  },
+  {
+   "src": "img/cruise-command-brand-identity/13.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/14.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/15.jpg",
+   "w": 2800,
+   "h": 1572
+  },
+  {
+   "src": "img/cruise-command-brand-identity/16.jpg",
+   "w": 2800,
+   "h": 1742
+  },
+  {
+   "src": "img/cruise-command-brand-identity/17.jpg",
+   "w": 2800,
+   "h": 1572
+  }
+ ]
 }
 ];
