@@ -6125,5 +6125,127 @@ window.PROJECTS = [
  { "src": "img/rare-words-brand-identity/17.jpg", "w": 2800, "h": 1866 },
  { "src": "img/rare-words-brand-identity/18.jpg", "w": 2800, "h": 1800 }
  ]
+},
+{
+ "slug": "cnmi-central-brand-identity",
+ "guide": "https://www.figma.com/design/sKf5ZS8FF4j2tWq6ilmuvF?node-id=106-2",
+ "seamless": true,
+ "type": "brand",
+ "title": "CNMI Central: Island Directory Brand Identity",
+ "desc": "",
+ "cats": "Branding, Brand Identity",
+ "tags": [
+  "brand identity",
+  "branding",
+  "local directory",
+  "logo design"
+ ],
+ "thumb": {
+  "src": "img/cnmi-central-brand-identity/thumb.jpg",
+  "w": 1200,
+  "h": 938
+ },
+ "images": [
+  {
+   "src": "img/cnmi-central-brand-identity/01.mp4",
+   "w": 2800,
+   "h": 1588
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/02.jpg",
+   "w": 2800,
+   "h": 1360
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/03.jpg",
+   "w": 2800,
+   "h": 2100
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/04.jpg",
+   "w": 2800,
+   "h": 1588
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/05.jpg",
+   "w": 2800,
+   "h": 1788
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/06.mp4",
+   "w": 2800,
+   "h": 1742
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/07.jpg",
+   "w": 2800,
+   "h": 1520
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/08.mp4",
+   "w": 2800,
+   "h": 2636
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/09.mp4",
+   "w": 2800,
+   "h": 340
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/10.jpg",
+   "w": 2800,
+   "h": 1588
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/11.jpg",
+   "w": 2800,
+   "h": 2184
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/12.jpg",
+   "w": 2800,
+   "h": 1854
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/13.jpg",
+   "w": 2800,
+   "h": 1588
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/14.jpg",
+   "w": 2800,
+   "h": 1560
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/15.jpg",
+   "w": 2800,
+   "h": 1358
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/16.jpg",
+   "w": 2800,
+   "h": 1500
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/17.mp4",
+   "w": 2800,
+   "h": 1720
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/18.jpg",
+   "w": 2800,
+   "h": 1440
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/19.jpg",
+   "w": 2800,
+   "h": 1258
+  },
+  {
+   "src": "img/cnmi-central-brand-identity/20.mp4",
+   "w": 2800,
+   "h": 1840
+  }
+ ]
 }
 ];
