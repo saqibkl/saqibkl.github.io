@@ -4198,52 +4198,114 @@ window.PROJECTS = [
  {
   "slug": "alvi-ad-architecture-website",
   "type": "web",
-  "title": "ALVI+AD: Architecture and Design Website",
-  "desc": "ALVI+AD is an architecture and design practice.",
+  "title": "ALVI+AD: Advertising Agency Website",
+  "desc": "ALVI+AD is an advertising agency in Sydney.",
   "cats": "UI/UX, Web Design",
   "tags": [
    "ui/ux",
    "web design",
    "website",
-   "architecture",
-   "construction",
-   "design studio"
+   "advertising agency",
+   "b2b",
+   "landing page",
+   "lead generation"
   ],
   "thumb": {
-   "src": "img/alvi-ad-architecture-website/thumb.jpg",
+   "src": "img/alvi-ad-architecture-website/thumb_v06.jpg",
    "w": 1200,
-   "h": 900
+   "h": 938
   },
   "images": [
    {
-    "src": "img/alvi-ad-architecture-website/01.jpg",
-    "w": 1600,
-    "h": 1083
+    "src": "img/alvi-ad-architecture-website/00_v06.mp4",
+    "w": 1920,
+    "h": 1080,
+    "sound": true
    },
    {
-    "src": "img/alvi-ad-architecture-website/02.jpg",
-    "w": 1600,
-    "h": 2786
+    "src": "img/alvi-ad-architecture-website/01_v06.jpg",
+    "w": 1920,
+    "h": 1236
    },
    {
-    "src": "img/alvi-ad-architecture-website/03.jpg",
-    "w": 1600,
-    "h": 1000
+    "src": "img/alvi-ad-architecture-website/02_v06.jpg",
+    "w": 1920,
+    "h": 756
    },
    {
-    "src": "img/alvi-ad-architecture-website/04.jpg",
-    "w": 1600,
-    "h": 983
+    "src": "img/alvi-ad-architecture-website/03_v06.jpg",
+    "w": 1920,
+    "h": 1236
    },
    {
-    "src": "img/alvi-ad-architecture-website/05.jpg",
-    "w": 1600,
-    "h": 1000
+    "src": "img/alvi-ad-architecture-website/04_v06.mp4",
+    "w": 1400,
+    "h": 600
    },
    {
-    "src": "img/alvi-ad-architecture-website/06.jpg",
-    "w": 1600,
-    "h": 1817
+    "src": "img/alvi-ad-architecture-website/05_v06.jpg",
+    "w": 1920,
+    "h": 1236
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/06_v06.mp4",
+    "w": 1400,
+    "h": 900
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/07_v06.mp4",
+    "w": 1400,
+    "h": 900
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/08_v06.jpg",
+    "w": 1920,
+    "h": 1236
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/09_v06.jpg",
+    "w": 1920,
+    "h": 1236
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/10_v06.jpg",
+    "w": 1920,
+    "h": 4305
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/11_v06.jpg",
+    "w": 1920,
+    "h": 756
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/12_v06.jpg",
+    "w": 1920,
+    "h": 1236
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/13_v06.jpg",
+    "w": 1920,
+    "h": 756
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/14_v06.jpg",
+    "w": 1920,
+    "h": 1685
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/15_v06.jpg",
+    "w": 1920,
+    "h": 1236
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/16_v06.mp4",
+    "w": 1400,
+    "h": 900
+   },
+   {
+    "src": "img/alvi-ad-architecture-website/17_v06.jpg",
+    "w": 1920,
+    "h": 1236
    }
   ]
  },

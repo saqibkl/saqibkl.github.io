@@ -1566,26 +1566,27 @@ window.CASES = {
   ]
  },
  "alvi-ad-architecture-website": {
-  "title": "ALVI+AD: Architecture and Design Website",
+  "title": "ALVI+AD: Advertising Agency Website",
   "tags": [
    "ui/ux",
    "web design",
    "website",
-   "architecture",
-   "construction",
-   "design studio"
+   "advertising agency",
+   "b2b",
+   "landing page",
+   "lead generation"
   ],
   "about": [
-   "ALVI+AD is an architecture and design practice."
+   "ALVI+AD is an advertising agency in Sydney. It talks to three kinds of visitor: local businesses, B2B companies and trade suppliers."
   ],
   "sections": [
    [
     "What we did",
-    "A modern multi-page website with project case studies, services and a clear path to start a project."
+    "A website where each visitor finds their own page fast. Every route ends at the same step: a call."
    ],
    [
     "Scope",
-    "UI/UX design, website design, design system and responsive layouts."
+    "Site structure, Home, Services, Industries, Locations and Our Approach pages, four landing pages, and one calm look in black and white with blue for key actions."
    ]
   ]
  },
